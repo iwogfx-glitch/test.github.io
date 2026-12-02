@@ -1,0 +1,16 @@
+https://iwogfx-glitch.github.io/test.github.io/itineraires-spirituels/feed.xml
+https://iwogfx-glitch.github.io/test.github.io/itineraires-spirituels/feed-002.xml
+https://iwogfx-glitch.github.io/test.github.io/itineraires-spirituels/feed-003.xml
+https://iwogfx-glitch.github.io/test.github.io/itineraires-spirituels/feed-004.xml
+https://iwogfx-glitch.github.io/test.github.io/theologie-eschatologie/feed.xml
+https://iwogfx-glitch.github.io/test.github.io/theologie-eschatologie/feed-002.xml
+https://iwogfx-glitch.github.io/test.github.io/theologie-eschatologie/feed-003.xml
+https://iwogfx-glitch.github.io/test.github.io/theologie-eschatologie/feed-004.xml
+https://iwogfx-glitch.github.io/test.github.io/relations-judeo-chretiennes/feed.xml
+https://iwogfx-glitch.github.io/test.github.io/relations-judeo-chretiennes/feed-002.xml
+https://iwogfx-glitch.github.io/test.github.io/relations-judeo-chretiennes/feed-003.xml
+https://iwogfx-glitch.github.io/test.github.io/relations-judeo-chretiennes/feed-004.xml
+https://iwogfx-glitch.github.io/test.github.io/relations-judeo-chretiennes/feed-005.xml
+https://iwogfx-glitch.github.io/test.github.io/relations-judeo-chretiennes/feed-006.xml
+https://iwogfx-glitch.github.io/test.github.io/manuscrits-inedits/feed.xml
+https://iwogfx-glitch.github.io/test.github.io/manuscrits-inedits/feed-002.xml
